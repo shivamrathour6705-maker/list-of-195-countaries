@@ -1,0 +1,31 @@
+table{
+    background-color: green;
+    border: black,dotted ; 
+    color:brown
+}
+th{
+    font-family:'Times New Roman', Times, serif ;
+    background-color: violet;
+
+
+}
+body{
+    background-color: purple;
+}
+#very{
+    background-color: yellow;
+}
+
+#first{
+    background-color: springgreen;
+
+}
+#second{
+    background-color: black;
+}
+#third{
+    background-color: salmon;
+}
+*{
+    /* universal selector kuch bi kaar baao bina kuch likhe */
+}
